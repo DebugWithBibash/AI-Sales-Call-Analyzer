@@ -60,7 +60,7 @@ Form  →  AI (Gemini)  →  Google Sheets  →  If score ≥ 8  →  Gmail aler
 
 ## Demo
 
-🎥 Demo video: *add your link here*
+🎥 Demo video: ********
 
 ## Author
 
