@@ -1,0 +1,47 @@
+SAMPLE SALES CALL TRANSCRIPTS (fake test data)
+ 
+Paste one transcript into the form's "Call Transcript" box.
+Use the Client Name and Agent Name shown above each one.
+ 
+ 
+=== Transcript 1 (should be HOT) ===
+Client Name: Sushmita Thapa
+Agent Name: Bibash
+ 
+Agent: Hi Sushmita, thanks for calling Easy Home Sale. How can I help?
+Sushmita: Hi! My husband and I are looking for a 3-bedroom house in De Pere. We just got pre-approved for $320,000.
+Agent: Great, congratulations! When are you hoping to move?
+Sushmita: Our lease ends in February, so we really want to be in a new place within two months.
+Agent: Do you need a yard or a garage?
+Sushmita: A yard for our kids would be perfect, and a garage would be nice. We're free to see houses this weekend.
+Agent: Perfect. I'll send you some listings today.
+Sushmita: Sounds good, thank you!
+ 
+ 
+=== Transcript 2 (should be WARM) ===
+Client Name: Subash Gurung
+Agent Name: Bibash
+ 
+Agent: Hi Subash, thanks for reaching out. What are you looking for?
+Subash: I'm thinking about selling my house in Green Bay and maybe buying something smaller.
+Agent: Okay. Do you know roughly what your home might be worth?
+Subash: Not really. Maybe around $250,000? I haven't checked.
+Agent: When are you thinking of selling?
+Subash: Maybe in the spring or summer. I want to see what the market looks like first.
+Agent: That makes sense. Would you like a free home value estimate?
+Subash: Yeah, that would help me decide.
+ 
+ 
+=== Transcript 3 (should be COLD) ===
+Client Name: Aakash Shrestha
+Agent Name: Bibash
+ 
+Agent: Hi Aakash, how can I help you today?
+Aakash: Hi, I'm just curious about home prices around Kewaunee.
+Agent: Are you thinking about buying?
+Aakash: Maybe someday. I'm renting right now and I'm not really saving yet.
+Agent: Do you have a timeline in mind?
+Aakash: Not really, maybe a few years. I was just looking online and got curious.
+Agent: No problem. I can add you to our newsletter for market updates.
+Aakash: Sure, that's fine.
+ 
